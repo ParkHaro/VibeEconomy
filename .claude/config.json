@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "VibeEconomy",
+    "description": "Vibe Economy Documentation System"
+  },
+  "languages": {
+    "default": "en",
+    "supported": ["en", "ko"]
+  },
+  "documentation": {
+    "root": "docs",
+    "categories": [
+      "architecture",
+      "guides",
+      "api"
+    ],
+    "meta_directory": "docs/_meta"
+  },
+  "templates": {
+    "directory": "templates"
+  },
+  "validation": {
+    "require_metadata": true,
+    "require_translations": true,
+    "check_broken_links": true
+  },
+  "git": {
+    "auto_commit": false,
+    "commit_message_template": "docs: {action} {document_id}"
+  }
+}

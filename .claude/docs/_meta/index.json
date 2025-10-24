@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2025-10-24",
+  "documents": [],
+  "statistics": {
+    "total_documents": 0,
+    "by_category": {
+      "architecture": 0,
+      "guides": 0,
+      "api": 0
+    },
+    "by_language": {
+      "en": 0,
+      "ko": 0
+    }
+  }
+}
